@@ -19,7 +19,7 @@ bob-plugin剑桥词典翻译插件
 3. 第三部分是所有含义的集合
 # 如何使用
 1. 安装bob软件
-2. 获取以bobplugin结尾的文件（可运行 `yarn install && node build.js --release` 自行构建，产物在 release 目录）
+2. [点这里下载插件](https://github.com/LuohiC/bob-plugin-cambridge-dictionary-mod/raw/main/release/bob-plugin-cambridge-dictionary-mod1.1.0.bobplugin)（也可以运行 `yarn install && node build.js --release` 自行构建，产物在 release 目录）
 3. 双击下载好的文件即可安装
 # 如何更新
 本修改版不支持自动更新，请重新下载安装新版本。可与原版同时安装，互不影响。
