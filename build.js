@@ -12,7 +12,7 @@ const INFO_JSON = {
   identifier: IDENTIFIER,
   version: version,
   category: "translate",
-  name: "剑桥词典中英文翻译",
+  name: "剑桥词典",
   author: "yaobinbin333",
   homepage: "https://github.com/yaobinbin333/bob-plugin-cambridge-dictionary",
   minBobVersion: "0.8.0",
