@@ -1,10 +1,10 @@
-<p align="center">
-<a href="https://github.com/yaobinbin333/bob-plugin-cambridge-dictionary/releases"><img src="https://img.shields.io/github/downloads/yaobinbin333/bob-plugin-cambridge-dictionary/total.svg" alt="release downloads"></a>
-</p>
-
 # bob-plugin-cambridge-dictionary
 bob-plugin剑桥词典翻译插件
 文本翻译插件，只针对英文转中文
+
+> 本项目是 [yaobinbin333/bob-plugin-cambridge-dictionary](https://github.com/yaobinbin333/bob-plugin-cambridge-dictionary) 的非官方修改版，原项目以 MIT 许可发布，版权声明见 [LICENSE](./LICENSE)。
+> 词典内容版权归 Cambridge University Press & Assessment 所有，本插件与其无关联。
+> 相比原版：修复若干查词错误，更换为更快的解析器，去除了使用统计上报。
 # 核心亮点
 1. 增加单词的英文解释
 2. 增加单词例句
@@ -19,7 +19,7 @@ bob-plugin剑桥词典翻译插件
 3. 第三部分是所有含义的集合
 # 如何使用
 1. 安装bob软件
-2. github右侧release中下载以bobplugin结尾的文件
+2. 获取以bobplugin结尾的文件（可运行 `yarn install && node build.js --release` 自行构建，产物在 release 目录）
 3. 双击下载好的文件即可安装
-# 如何检测更新
-bob设置页：插件列表-->插件列表中的剑桥词典中英文插件右键点击检测更新
+# 如何更新
+本修改版不支持自动更新，请重新下载安装新版本。可与原版同时安装，互不影响。
